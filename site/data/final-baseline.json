@@ -1,119 +1,79 @@
 {
- "updatedAt": "2026-11-29T16:05:13.753Z",
+ "updatedAt": "2026-12-02T08:02:56.834Z",
  "source": {
   "schedule": "site/data/schedule.json",
-  "scheduleUpdatedAt": "2026-11-29T16:04:47.417Z",
+  "scheduleUpdatedAt": "2026-12-02T08:02:21.605Z",
   "danmakuFiles": 202
  },
  "match": {
   "gameId": "",
   "bMatchId": "",
-  "tournament": "2026全球总决赛",
+  "tournament": "2026解说主持杯",
   "phase": "决赛",
   "mode": "BO5",
-  "date": "2026-11-15 03:00:00",
-  "place": "美国 纽约市布鲁克林",
-  "teamA": "GEN",
-  "teamB": "BLG",
-  "score": "1:3"
+  "date": "2026-12-19 16:00:00",
+  "place": "默认",
+  "teamA": "小组第一",
+  "teamB": "M12胜者",
+  "score": "0:0"
  },
  "teams": {
-  "GEN": {
+  "小组第一": {
    "series": {
-    "w": 5,
+    "w": 0,
     "l": 0,
-    "played": 5
+    "played": 0
    },
    "games": {
-    "w": 10,
-    "l": 1
+    "w": 0,
+    "l": 0
    },
    "bo5": {
-    "w": 2,
+    "w": 0,
     "l": 0,
-    "played": 2,
-    "gamesW": 6,
+    "played": 0,
+    "gamesW": 0,
     "gamesL": 0,
-    "sweeps": 2,
-    "series": [
-     {
-      "date": "2026-11-05 06:00:00",
-      "phase": "四分之一决赛",
-      "opponent": "LYON",
-      "score": "3:0",
-      "mode": "BO5",
-      "won": true
-     },
-     {
-      "date": "2026-11-08 06:00:00",
-      "phase": "半决赛",
-      "opponent": "IG",
-      "score": "3:0",
-      "mode": "BO5",
-      "won": true
-     }
-    ],
-    "sweepRate": 1
+    "sweeps": 0,
+    "series": [],
+    "sweepRate": 0
    },
-   "restDays": 7,
-   "lastMatch": {
-    "date": "2026-11-08 06:00:00",
-    "opponent": "IG"
-   }
+   "restDays": null,
+   "lastMatch": null
   },
-  "BLG": {
+  "M12胜者": {
    "series": {
-    "w": 5,
-    "l": 2,
-    "played": 7
+    "w": 0,
+    "l": 0,
+    "played": 0
    },
    "games": {
-    "w": 11,
-    "l": 4
+    "w": 0,
+    "l": 0
    },
    "bo5": {
-    "w": 2,
+    "w": 0,
     "l": 0,
-    "played": 2,
-    "gamesW": 6,
-    "gamesL": 1,
-    "sweeps": 1,
-    "series": [
-     {
-      "date": "2026-11-06 06:00:00",
-      "phase": "四分之一决赛",
-      "opponent": "DK",
-      "score": "3:0",
-      "mode": "BO5",
-      "won": true
-     },
-     {
-      "date": "2026-11-09 06:00:00",
-      "phase": "半决赛",
-      "opponent": "T1",
-      "score": "3:1",
-      "mode": "BO5",
-      "won": true
-     }
-    ],
-    "sweepRate": 0.5
+    "played": 0,
+    "gamesW": 0,
+    "gamesL": 0,
+    "sweeps": 0,
+    "series": [],
+    "sweepRate": 0
    },
-   "restDays": 6,
-   "lastMatch": {
-    "date": "2026-11-09 06:00:00",
-    "opponent": "T1"
-   }
+   "restDays": null,
+   "lastMatch": null
   }
  },
  "h2h": {
   "played": 1,
   "matches": [
    {
-    "date": "2026-11-15 03:00:00",
-    "event": "2026全球总决赛",
-    "score": "1:3",
-    "a": "GEN",
-    "b": "BLG"
+    "date": "2026-12-19 16:00:00",
+    "event": "2026解说主持杯",
+    "score": "0:0",
+    "a": "小组第一",
+    "b": "M12胜者"
    }
   ]
  },
@@ -121,29 +81,29 @@
   "method": "Bradley-Terry 对位单小局胜率 + 负二项 BO5 结算",
   "inputs": {
    "a": {
-    "team": "GEN",
-    "bo5GamesWon": 6,
+    "team": "小组第一",
+    "bo5GamesWon": 0,
     "bo5GamesLost": 0,
-    "smoothed": 0.875
+    "smoothed": 0.5
    },
    "b": {
-    "team": "BLG",
-    "bo5GamesWon": 6,
-    "bo5GamesLost": 1,
-    "smoothed": 0.7777777777777778
+    "team": "M12胜者",
+    "bo5GamesWon": 0,
+    "bo5GamesLost": 0,
+    "smoothed": 0.5
    }
   },
-  "perGameWinProb": 0.5294117647058824,
-  "prior": 0.5550199773639177,
+  "perGameWinProb": 0.5,
+  "prior": 0.5,
   "derivation": [
-   "GEN 本届 BO5 小局 6胜0负 → 平滑 (6+1)/(6+2) = 0.8750",
-   "BLG 本届 BO5 小局 6胜1负 → 平滑 (6+1)/(7+2) = 0.7778",
-   "对位单小局胜率 p = 0.8750 / (0.8750 + 0.7778) = 0.5294",
-   "赛前先验（0:0）= p³(1 + 3q + 6q²) = 55.50%"
+   "小组第一 本届 BO5 小局 0胜0负 → 平滑 (0+1)/(0+2) = 0.5000",
+   "M12胜者 本届 BO5 小局 0胜0负 → 平滑 (0+1)/(0+2) = 0.5000",
+   "对位单小局胜率 p = 0.5000 / (0.5000 + 0.5000) = 0.5000",
+   "赛前先验（0:0）= p³(1 + 3q + 6q²) = 50.00%"
   ]
  },
  "danmaku": {
-  "sampleCount": 9882,
+  "sampleCount": 9885,
   "hotDict": [
    "GEN",
    "BLG",
@@ -280,7 +240,7 @@
    },
    {
     "word": "强",
-    "count": 262
+    "count": 263
    },
    {
     "word": "AL",
@@ -336,7 +296,7 @@
    },
    {
     "word": "菜",
-    "count": 105
+    "count": 106
    },
    {
     "word": "G2",
@@ -352,8 +312,8 @@
    }
   ],
   "sentiment": {
-   "positive": 1834,
-   "negative": 617,
+   "positive": 1835,
+   "negative": 618,
    "index": 74.8,
    "method": "词典法（正/负情绪词命中次数占比），仅供趋势参考"
   },
