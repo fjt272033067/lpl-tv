@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T10:42:47.123Z",
+ "updatedAt": "2026-12-02T11:02:49.291Z",
  "currentMatch": "",
  "rooms": [
   {
@@ -7,15 +7,15 @@
    "uid": 50329118,
    "title": "恭喜BLG获得2026英雄联盟全球总决赛冠军",
    "live": true,
-   "online": 61663,
-   "attention": 18154736,
+   "online": 65816,
+   "attention": 18154696,
    "uname": "",
    "area": "游戏赛事",
    "cover": "data/cover/7734200.jpg",
    "stream": {
-    "url": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/474519/live_7734200_bs_1348183_1500.m3u8?expires=1796211761&len=0&oi=2896975813&pt=web&qn=150&trid=1000777bc0427bf8b9275d9607f90f6b0ff6&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=2ad8660efc4f9e8e43823c54cce6db11&site=c56cdce84836dccb278037142be305f3&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&origin_bitrate=607&source=puv3_onetier&cid=7734200&score=100&pp=&codec=0&hdr_type=0&media_type=0&suffix=1500&info_source=hot_cache&p2p_type=-1&sk=e1f4ebebe465a2c143c02b0228f25a8b&deploy_env=prod&sl=10&hot_cdn=852364&vd=bc&src=puv3&order=1",
-    "flvUrl": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/474519/live_7734200_bs_1348183_1500.flv?expires=1796211761&len=0&oi=2896975813&pt=web&qn=150&trid=1000777bc0427bf8b9275d9607f90f6b0ff6&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=2ad8660efc4f9e8e43823c54cce6db11&site=c56cdce84836dccb278037142be305f3&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&origin_bitrate=607&source=puv3_onetier&cid=7734200&score=100&pp=&codec=0&hdr_type=0&media_type=0&suffix=1500&info_source=hot_cache&p2p_type=-1&sk=e1f4ebebe465a2c143c02b0228f25a8b&deploy_env=prod&sl=10&hot_cdn=852364&vd=bc&src=puv3&order=1",
-    "expires": 1796211761,
+    "url": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/788943/live_7734200_bs_1348183_1500.m3u8?expires=1796212963&len=0&oi=341864216&pt=web&qn=150&trid=10000ce18c5045a2197b5aefeebd9e6b0ffa&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=bf2afbf5ae51e9d7d9d49429cc5822e5&site=11e9b09d45b7123967e41a1f4d93bb11&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&p2p_type=-1&pp=&codec=0&media_type=0&sk=e1f4ebebe465a2c143c02b0228f25a8b&hdr_type=0&suffix=1500&hot_cdn=852364&deploy_env=prod&info_source=hot_cache&origin_bitrate=751&source=puv3_onetier&score=100&cid=7734200&sl=10&vd=bc&src=puv3&order=1",
+    "flvUrl": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/788943/live_7734200_bs_1348183_1500.flv?expires=1796212963&len=0&oi=341864216&pt=web&qn=150&trid=10000ce18c5045a2197b5aefeebd9e6b0ffa&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=bf2afbf5ae51e9d7d9d49429cc5822e5&site=11e9b09d45b7123967e41a1f4d93bb11&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&p2p_type=-1&pp=&codec=0&media_type=0&sk=e1f4ebebe465a2c143c02b0228f25a8b&hdr_type=0&suffix=1500&hot_cdn=852364&deploy_env=prod&info_source=hot_cache&origin_bitrate=751&source=puv3_onetier&score=100&cid=7734200&sl=10&vd=bc&src=puv3&order=1",
+    "expires": 1796212963,
     "qn": 150,
     "qnName": "高清",
     "type": "hls"
@@ -23,19 +23,39 @@
    "biliUrl": "https://live.bilibili.com/7734200"
   },
   {
+   "roomid": 613087,
+   "uid": 30998644,
+   "title": "WS现在不是很虚弱",
+   "live": true,
+   "online": 4463,
+   "attention": 105492,
+   "uname": "",
+   "area": "英雄联盟",
+   "cover": "",
+   "stream": {
+    "url": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/998254/live_igepg_SNNJZ4U_3vmzq_2500.m3u8?expires=1796212965&len=0&oi=341864216&pt=web&qn=250&trid=10004dd90577139d8f3110e1ad20476b0ffa&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=b0b5d4f660d58bc8866928fa939927eb&site=dba4758ec943d15da516cc47737f6526&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&source=puv3_onetier&origin_bitrate=1539&hot_cdn=0&suffix=2500&cid=613087&sk=0480b9d2936c72ddd70c94947b704c65&hdr_type=0&codec=0&deploy_env=prod&info_source=cache&media_type=0&score=1&p2p_type=-1&pp=&sl=1&vd=bc&src=puv3&order=1",
+    "flvUrl": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/998254/live_igepg_SNNJZ4U_3vmzq_2500.flv?expires=1796212965&len=0&oi=341864216&pt=web&qn=250&trid=10004dd90577139d8f3110e1ad20476b0ffa&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=b0b5d4f660d58bc8866928fa939927eb&site=dba4758ec943d15da516cc47737f6526&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&source=puv3_onetier&origin_bitrate=1539&hot_cdn=0&suffix=2500&cid=613087&sk=0480b9d2936c72ddd70c94947b704c65&hdr_type=0&codec=0&deploy_env=prod&info_source=cache&media_type=0&score=1&p2p_type=-1&pp=&sl=1&vd=bc&src=puv3&order=1",
+    "expires": 1796212965,
+    "qn": 250,
+    "qnName": "超清",
+    "type": "hls"
+   },
+   "biliUrl": "https://live.bilibili.com/613087"
+  },
+  {
    "roomid": 23612045,
    "uid": 365902357,
    "title": "2026守望先锋全球总决赛第一日",
    "live": true,
-   "online": 601141,
-   "attention": 407544,
+   "online": 580508,
+   "attention": 407579,
    "uname": "",
    "area": "游戏赛事",
    "cover": "",
    "stream": {
-    "url": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/168900/live_61uk2d_SgrUu9T_y2znc_2500.m3u8?expires=1796211763&len=0&oi=2896975813&pt=web&qn=250&trid=100074424f5ec4baa5ee0d4a99acc46b0ff6&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=11023a8312008204365026242bf2efc8&site=38e7d1a8d1124ffe9f74a35033db45ce&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&p2p_type=-1&source=puv3_onetier&suffix=2500&pp=rtmp&origin_bitrate=2262&sl=10&hot_cdn=909773&cid=23612045&score=50&hdr_type=0&media_type=0&sk=49cda94661a0cf39660a0c0da367587c&info_source=hot_cache&codec=0&deploy_env=prod&vd=bc&src=puv3&order=1",
-    "flvUrl": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/168900/live_61uk2d_SgrUu9T_y2znc_2500.flv?expires=1796211763&len=0&oi=2896975813&pt=web&qn=250&trid=100074424f5ec4baa5ee0d4a99acc46b0ff6&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=11023a8312008204365026242bf2efc8&site=38e7d1a8d1124ffe9f74a35033db45ce&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&p2p_type=-1&source=puv3_onetier&suffix=2500&pp=rtmp&origin_bitrate=2262&sl=10&hot_cdn=909773&cid=23612045&score=50&hdr_type=0&media_type=0&sk=49cda94661a0cf39660a0c0da367587c&info_source=hot_cache&codec=0&deploy_env=prod&vd=bc&src=puv3&order=1",
-    "expires": 1796211763,
+    "url": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/335900/live_61uk2d_SgrUu9T_y2znc_2500.m3u8?expires=1796212966&len=0&oi=341864216&pt=web&qn=250&trid=10007b5ca28cfc940f4f022f9fcd4f6b0ffa&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=7fe3f2e230326b33b5b2a468b97c9a18&site=b1961cbec5dd15850d75e89518db0e56&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&sk=49cda94661a0cf39660a0c0da367587c&pp=rtmp&score=45&cid=23612045&hdr_type=0&codec=0&deploy_env=prod&suffix=2500&media_type=0&source=puv3_onetier&origin_bitrate=643&hot_cdn=909773&p2p_type=-1&info_source=hot_cache&sl=10&vd=bc&src=puv3&order=1",
+    "flvUrl": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/335900/live_61uk2d_SgrUu9T_y2znc_2500.flv?expires=1796212966&len=0&oi=341864216&pt=web&qn=250&trid=10007b5ca28cfc940f4f022f9fcd4f6b0ffa&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=7fe3f2e230326b33b5b2a468b97c9a18&site=b1961cbec5dd15850d75e89518db0e56&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&sk=49cda94661a0cf39660a0c0da367587c&pp=rtmp&score=45&cid=23612045&hdr_type=0&codec=0&deploy_env=prod&suffix=2500&media_type=0&source=puv3_onetier&origin_bitrate=643&hot_cdn=909773&p2p_type=-1&info_source=hot_cache&sl=10&vd=bc&src=puv3&order=1",
+    "expires": 1796212966,
     "qn": 250,
     "qnName": "超清",
     "type": "hls"
@@ -47,17 +67,17 @@
    "uid": 29320048,
    "title": "多视角OB 2026PGC全球总决赛   生存赛 DAY1",
    "live": true,
-   "online": 357,
-   "attention": 30519,
+   "online": 1108,
+   "attention": 30520,
    "uname": "",
    "area": "逃离鸭科夫",
    "cover": "",
    "stream": {
-    "url": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/952609/live_hgfhs_S7GvNxF_i1xe7.m3u8?expires=1796211765&len=0&oi=2896975813&pt=web&qn=10000&trid=100019739b1a351cedbd1926125a146b0ff6&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=9ef2e22f3af030b308f4d5627eb270f8&site=c510c97c92afcd1edd31e809c9482b9a&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&origin_bitrate=10032&pp=rtmp&hot_cdn=0&source=puv3_onetier&suffix=origin&hdr_type=0&sk=2220fd95348a007d0bce9070bc0add29&info_source=origin&cid=26403082&media_type=0&p2p_type=-1&sl=1&score=40&codec=0&deploy_env=prod&vd=bc&src=puv3&order=1",
-    "flvUrl": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/952609/live_hgfhs_S7GvNxF_i1xe7.flv?expires=1796211765&len=0&oi=2896975813&pt=web&qn=10000&trid=100019739b1a351cedbd1926125a146b0ff6&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=9ef2e22f3af030b308f4d5627eb270f8&site=c510c97c92afcd1edd31e809c9482b9a&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&origin_bitrate=10032&pp=rtmp&hot_cdn=0&source=puv3_onetier&suffix=origin&hdr_type=0&sk=2220fd95348a007d0bce9070bc0add29&info_source=origin&cid=26403082&media_type=0&p2p_type=-1&sl=1&score=40&codec=0&deploy_env=prod&vd=bc&src=puv3&order=1",
-    "expires": 1796211765,
-    "qn": 10000,
-    "qnName": "原画",
+    "url": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/737604/live_hgfhs_S7GvNxF_i1xe7_2500.m3u8?expires=1796212967&len=0&oi=341864216&pt=web&qn=250&trid=1000498b455289348fe4771e27477a6b0ffa&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=e606e638ee927d547bbf3e9364456ec7&site=365470ee850ec1a3e86b1f2d9759aef8&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&source=puv3_onetier&media_type=0&codec=0&sl=1&cid=26403082&deploy_env=prod&hot_cdn=0&suffix=2500&origin_bitrate=691&sk=a7ada03eaf98cb2030af96a65dacfa33&info_source=cache&pp=rtmp&hdr_type=0&p2p_type=-1&score=1&vd=bc&src=puv3&order=1",
+    "flvUrl": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/737604/live_hgfhs_S7GvNxF_i1xe7_2500.flv?expires=1796212967&len=0&oi=341864216&pt=web&qn=250&trid=1000498b455289348fe4771e27477a6b0ffa&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=e606e638ee927d547bbf3e9364456ec7&site=365470ee850ec1a3e86b1f2d9759aef8&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&source=puv3_onetier&media_type=0&codec=0&sl=1&cid=26403082&deploy_env=prod&hot_cdn=0&suffix=2500&origin_bitrate=691&sk=a7ada03eaf98cb2030af96a65dacfa33&info_source=cache&pp=rtmp&hdr_type=0&p2p_type=-1&score=1&vd=bc&src=puv3&order=1",
+    "expires": 1796212967,
+    "qn": 250,
+    "qnName": "超清",
     "type": "hls"
    },
    "biliUrl": "https://live.bilibili.com/26403082"
@@ -67,15 +87,15 @@
    "uid": 178778949,
    "title": "自然之力全球总决赛Day3",
    "live": true,
-   "online": 3547,
-   "attention": 3109967,
+   "online": 3573,
+   "attention": 3109954,
    "uname": "",
    "area": "英雄联盟",
    "cover": "",
    "stream": {
-    "url": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/779957/live_2yfupx_Sfqut1P_38qji_2500.m3u8?expires=1796211766&len=0&oi=2896975813&pt=web&qn=250&trid=1000387afe38709db7f7117419cefb6b0ff6&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=f1a6c7f944930f61370b46efbe061d9e&site=c66b826178a0cfa6a7a524752c2a00d9&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&p2p_type=-1&score=1&origin_bitrate=1307&hot_cdn=852356&cid=5472071&source=puv3_onetier&pp=&deploy_env=prod&info_source=origin&sl=1&sk=b99362092a03c2337a740868f967e3a0&suffix=2500&codec=0&hdr_type=0&media_type=0&vd=bc&src=puv3&order=1",
-    "flvUrl": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/779957/live_2yfupx_Sfqut1P_38qji_2500.flv?expires=1796211766&len=0&oi=2896975813&pt=web&qn=250&trid=1000387afe38709db7f7117419cefb6b0ff6&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=f1a6c7f944930f61370b46efbe061d9e&site=c66b826178a0cfa6a7a524752c2a00d9&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&p2p_type=-1&score=1&origin_bitrate=1307&hot_cdn=852356&cid=5472071&source=puv3_onetier&pp=&deploy_env=prod&info_source=origin&sl=1&sk=b99362092a03c2337a740868f967e3a0&suffix=2500&codec=0&hdr_type=0&media_type=0&vd=bc&src=puv3&order=1",
-    "expires": 1796211766,
+    "url": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/567400/live_2yfupx_Sfqut1P_38qji_2500.m3u8?expires=1796212968&len=0&oi=341864216&pt=web&qn=250&trid=10006fab95ad47f618b25644d702246b0ffa&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=de0e89d28cd2861978c35a67313b7874&site=3594f270521602928aee8a0984211f19&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&score=1&deploy_env=prod&p2p_type=-1&sk=b99362092a03c2337a740868f967e3a0&codec=0&hdr_type=0&info_source=cache&source=puv3_onetier&suffix=2500&cid=5472071&media_type=0&sl=1&pp=&origin_bitrate=1106&hot_cdn=852356&vd=bc&src=puv3&order=1",
+    "flvUrl": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/567400/live_2yfupx_Sfqut1P_38qji_2500.flv?expires=1796212968&len=0&oi=341864216&pt=web&qn=250&trid=10006fab95ad47f618b25644d702246b0ffa&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=de0e89d28cd2861978c35a67313b7874&site=3594f270521602928aee8a0984211f19&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&score=1&deploy_env=prod&p2p_type=-1&sk=b99362092a03c2337a740868f967e3a0&codec=0&hdr_type=0&info_source=cache&source=puv3_onetier&suffix=2500&cid=5472071&media_type=0&sl=1&pp=&origin_bitrate=1106&hot_cdn=852356&vd=bc&src=puv3&order=1",
+    "expires": 1796212968,
     "qn": 250,
     "qnName": "超清",
     "type": "hls"
@@ -88,25 +108,12 @@
    "title": "2026英雄联盟全球总决赛二路直播间",
    "live": false,
    "online": 0,
-   "attention": 4294326,
+   "attention": 4294324,
    "uname": "",
    "area": "游戏赛事",
    "cover": "data/cover/8016907.jpg",
    "stream": null,
    "biliUrl": "https://live.bilibili.com/8016907"
-  },
-  {
-   "roomid": 613087,
-   "uid": 30998644,
-   "title": "WS现在可能很虚弱",
-   "live": false,
-   "online": 0,
-   "attention": 105492,
-   "uname": "",
-   "area": "英雄联盟",
-   "cover": "",
-   "stream": null,
-   "biliUrl": "https://live.bilibili.com/613087"
   }
  ],
  "externalRooms": [
