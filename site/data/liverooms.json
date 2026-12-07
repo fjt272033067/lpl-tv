@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T15:29:02.636Z",
+ "updatedAt": "2026-12-07T15:48:55.594Z",
  "currentMatch": "",
  "rooms": [
   {
@@ -7,15 +7,15 @@
    "uid": 50329118,
    "title": "【预告】8号17点WRB vs PIG",
    "live": true,
-   "online": 110524,
-   "attention": 18136932,
+   "online": 102525,
+   "attention": 18136828,
    "uname": "",
    "area": "游戏赛事",
    "cover": "data/cover/7734200.jpg",
    "stream": {
-    "url": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/775641/live_50329118_9516950_1500.m3u8?expires=1796660941&len=0&oi=676385923&pt=web&qn=150&trid=10003c4d1592d86b78932df897087c6b16d0&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=d004326f74b823f782486ff7624acead&site=6fa1fa8df27045146fd317bc2ccec496&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&cid=7734200&hot_cdn=852364&score=100&sl=10&info_source=hot_cache&codec=0&sk=bb76d57d3d41df8544cbd17ff795d427&suffix=1500&deploy_env=prod&source=puv3_onetier&origin_bitrate=606&hdr_type=0&pp=&media_type=0&p2p_type=-1&vd=bc&src=puv3&order=1",
-    "flvUrl": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/775641/live_50329118_9516950_1500.flv?expires=1796660941&len=0&oi=676385923&pt=web&qn=150&trid=10003c4d1592d86b78932df897087c6b16d0&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=d004326f74b823f782486ff7624acead&site=6fa1fa8df27045146fd317bc2ccec496&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&cid=7734200&hot_cdn=852364&score=100&sl=10&info_source=hot_cache&codec=0&sk=bb76d57d3d41df8544cbd17ff795d427&suffix=1500&deploy_env=prod&source=puv3_onetier&origin_bitrate=606&hdr_type=0&pp=&media_type=0&p2p_type=-1&vd=bc&src=puv3&order=1",
-    "expires": 1796660941,
+    "url": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/472322/live_7734200_bs_1348183_1500.m3u8?expires=1796662133&len=0&oi=2272747496&pt=web&qn=150&trid=10005f70b4bc79fbd0061efaba959f6b16d5&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=86354b99de81d2d1d15066b53141fbf0&site=8094d83c572b77b33bb66314fc75e971&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&sk=e1f4ebebe465a2c143c02b0228f25a8b&p2p_type=-1&info_source=hot_cache&score=100&media_type=0&sl=10&pp=&deploy_env=prod&suffix=1500&source=puv3_onetier&codec=0&hot_cdn=852364&origin_bitrate=896&cid=7734200&hdr_type=0&vd=bc&src=puv3&order=1",
+    "flvUrl": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/472322/live_7734200_bs_1348183_1500.flv?expires=1796662133&len=0&oi=2272747496&pt=web&qn=150&trid=10005f70b4bc79fbd0061efaba959f6b16d5&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=86354b99de81d2d1d15066b53141fbf0&site=8094d83c572b77b33bb66314fc75e971&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&sk=e1f4ebebe465a2c143c02b0228f25a8b&p2p_type=-1&info_source=hot_cache&score=100&media_type=0&sl=10&pp=&deploy_env=prod&suffix=1500&source=puv3_onetier&codec=0&hot_cdn=852364&origin_bitrate=896&cid=7734200&hdr_type=0&vd=bc&src=puv3&order=1",
+    "expires": 1796662133,
     "qn": 150,
     "qnName": "高清",
     "type": "hls"
@@ -28,7 +28,7 @@
    "title": "2026英雄联盟全球总决赛二路直播间",
    "live": false,
    "online": 0,
-   "attention": 4293459,
+   "attention": 4293456,
    "uname": "",
    "area": "游戏赛事",
    "cover": "data/cover/8016907.jpg",
