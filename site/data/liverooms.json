@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T11:32:27.361Z",
+ "updatedAt": "2026-12-09T11:52:22.015Z",
  "currentMatch": "",
  "rooms": [
   {
@@ -7,15 +7,15 @@
    "uid": 50329118,
    "title": "【直播】PIG vs GBS",
    "live": true,
-   "online": 5252362,
-   "attention": 18131366,
+   "online": 5185301,
+   "attention": 18131299,
    "uname": "",
    "area": "游戏赛事",
    "cover": "data/cover/7734200.jpg",
    "stream": {
-    "url": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/605381/live_50329118_9516950_1500.m3u8?expires=1796819545&len=0&oi=53124514&pt=web&qn=150&trid=10003bef635a8f9229262628f7ccdc6b193c&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=43354afc8efdbed672c8dc064e3c55e4&site=5ba0efc8c1c3b22a0d7bb8c2bb8171e8&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&sl=10&info_source=hot_cache&p2p_type=-1&deploy_env=prod&origin_bitrate=839&pp=&hot_cdn=909773&codec=0&suffix=1500&media_type=0&score=100&sk=bb76d57d3d41df8544cbd17ff795d427&hdr_type=0&source=puv3_onetier&cid=7734200&vd=bc&src=puv3&order=1",
-    "flvUrl": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/605381/live_50329118_9516950_1500.flv?expires=1796819545&len=0&oi=53124514&pt=web&qn=150&trid=10003bef635a8f9229262628f7ccdc6b193c&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=43354afc8efdbed672c8dc064e3c55e4&site=5ba0efc8c1c3b22a0d7bb8c2bb8171e8&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&sl=10&info_source=hot_cache&p2p_type=-1&deploy_env=prod&origin_bitrate=839&pp=&hot_cdn=909773&codec=0&suffix=1500&media_type=0&score=100&sk=bb76d57d3d41df8544cbd17ff795d427&hdr_type=0&source=puv3_onetier&cid=7734200&vd=bc&src=puv3&order=1",
-    "expires": 1796819545,
+    "url": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/177429/live_7734200_bs_1348183_1500.m3u8?expires=1796820740&len=0&oi=2257203139&pt=web&qn=150&trid=1000001b2fac15c29783238e4a57976b1940&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=bff66927af2eba009072ea7b8f4a4116&site=f44b14a9a4957ffda59fdecfc68885a0&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&cid=7734200&info_source=hot_cache&p2p_type=-1&hot_cdn=909773&score=100&origin_bitrate=356&media_type=0&sl=10&source=puv3_onetier&hdr_type=0&sk=e1f4ebebe465a2c143c02b0228f25a8b&deploy_env=prod&pp=&suffix=1500&codec=0&vd=bc&src=puv3&order=1",
+    "flvUrl": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/177429/live_7734200_bs_1348183_1500.flv?expires=1796820740&len=0&oi=2257203139&pt=web&qn=150&trid=1000001b2fac15c29783238e4a57976b1940&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=bff66927af2eba009072ea7b8f4a4116&site=f44b14a9a4957ffda59fdecfc68885a0&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&cid=7734200&info_source=hot_cache&p2p_type=-1&hot_cdn=909773&score=100&origin_bitrate=356&media_type=0&sl=10&source=puv3_onetier&hdr_type=0&sk=e1f4ebebe465a2c143c02b0228f25a8b&deploy_env=prod&pp=&suffix=1500&codec=0&vd=bc&src=puv3&order=1",
+    "expires": 1796820740,
     "qn": 150,
     "qnName": "高清",
     "type": "hls"
@@ -41,7 +41,7 @@
    "title": "WS现在不可能很虚弱",
    "live": false,
    "online": 0,
-   "attention": 105365,
+   "attention": 105364,
    "uname": "",
    "area": "英雄联盟",
    "cover": "",
