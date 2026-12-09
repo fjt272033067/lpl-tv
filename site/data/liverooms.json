@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T16:09:16.265Z",
+ "updatedAt": "2026-12-09T16:29:03.187Z",
  "currentMatch": "",
  "rooms": [
   {
@@ -7,15 +7,15 @@
    "uid": 50329118,
    "title": "【预告】14号16点WEG vs OIG",
    "live": true,
-   "online": 67297,
-   "attention": 18130350,
+   "online": 64465,
+   "attention": 18130279,
    "uname": "",
    "area": "游戏赛事",
    "cover": "data/cover/7734200.jpg",
    "stream": {
-    "url": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/387904/live_7734200_bs_1348183_1500.m3u8?expires=1796836153&len=0&oi=676047846&pt=web&qn=150&trid=100037294bb7b8d8c5be185bd13fb76b197d&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=b32bf9b012defcbdcf7a86a1b9b4a398&site=0fecad3a0437a7d8838edaaca2f7efbc&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&source=puv3_onetier&sk=e1f4ebebe465a2c143c02b0228f25a8b&p2p_type=-1&deploy_env=prod&hdr_type=0&pp=&info_source=hot_cache&origin_bitrate=792&media_type=0&sl=10&cid=7734200&codec=0&hot_cdn=852364&score=100&suffix=1500&vd=bc&src=puv3&order=1",
-    "flvUrl": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/387904/live_7734200_bs_1348183_1500.flv?expires=1796836153&len=0&oi=676047846&pt=web&qn=150&trid=100037294bb7b8d8c5be185bd13fb76b197d&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=b32bf9b012defcbdcf7a86a1b9b4a398&site=0fecad3a0437a7d8838edaaca2f7efbc&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&source=puv3_onetier&sk=e1f4ebebe465a2c143c02b0228f25a8b&p2p_type=-1&deploy_env=prod&hdr_type=0&pp=&info_source=hot_cache&origin_bitrate=792&media_type=0&sl=10&cid=7734200&codec=0&hot_cdn=852364&score=100&suffix=1500&vd=bc&src=puv3&order=1",
-    "expires": 1796836153,
+    "url": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/736606/live_7734200_bs_1348183_1500.m3u8?expires=1796837340&len=0&oi=346242260&pt=web&qn=150&trid=1000065f0f5fe010bdcc30b409a61c6b1981&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=545a7581e7357a58c6c1b3137d3aa8f8&site=b9cc5bff5dadfbf233fec1c2e32b2a2e&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&media_type=0&source=puv3_onetier&p2p_type=-1&sl=10&score=100&sk=e1f4ebebe465a2c143c02b0228f25a8b&hdr_type=0&origin_bitrate=414&suffix=1500&info_source=hot_cache&hot_cdn=852364&codec=0&deploy_env=prod&cid=7734200&pp=&vd=bc&src=puv3&order=1",
+    "flvUrl": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/736606/live_7734200_bs_1348183_1500.flv?expires=1796837340&len=0&oi=346242260&pt=web&qn=150&trid=1000065f0f5fe010bdcc30b409a61c6b1981&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=545a7581e7357a58c6c1b3137d3aa8f8&site=b9cc5bff5dadfbf233fec1c2e32b2a2e&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&media_type=0&source=puv3_onetier&p2p_type=-1&sl=10&score=100&sk=e1f4ebebe465a2c143c02b0228f25a8b&hdr_type=0&origin_bitrate=414&suffix=1500&info_source=hot_cache&hot_cdn=852364&codec=0&deploy_env=prod&cid=7734200&pp=&vd=bc&src=puv3&order=1",
+    "expires": 1796837340,
     "qn": 150,
     "qnName": "高清",
     "type": "hls"
@@ -27,15 +27,15 @@
    "uid": 285001731,
    "title": "LPL转会期风云讨论！",
    "live": true,
-   "online": 5005,
-   "attention": 37994,
+   "online": 4764,
+   "attention": 37997,
    "uname": "",
    "area": "英雄联盟",
    "cover": "",
    "stream": {
-    "url": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/728602/live_4pokqr_Su5zyFI_d2z48_2500.m3u8?expires=1796836155&len=0&oi=676047846&pt=web&qn=250&trid=10005bae105138e7c2f948a459018f6b197d&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=4d87d759ae1b4e7beb1f35120fc467ad&site=1cdc78d78f4a0f755ec0e62f02e7bb19&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&cid=1929639184&sk=38fa21bccc2be71bfc0c4d3115f3c713&p2p_type=-1&sl=1&suffix=2500&info_source=cache&media_type=0&hdr_type=0&score=42&codec=0&source=puv3_onetier&origin_bitrate=231&pp=&hot_cdn=57345&deploy_env=prod&vd=bc&src=puv3&order=1",
-    "flvUrl": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/728602/live_4pokqr_Su5zyFI_d2z48_2500.flv?expires=1796836155&len=0&oi=676047846&pt=web&qn=250&trid=10005bae105138e7c2f948a459018f6b197d&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=4d87d759ae1b4e7beb1f35120fc467ad&site=1cdc78d78f4a0f755ec0e62f02e7bb19&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&cid=1929639184&sk=38fa21bccc2be71bfc0c4d3115f3c713&p2p_type=-1&sl=1&suffix=2500&info_source=cache&media_type=0&hdr_type=0&score=42&codec=0&source=puv3_onetier&origin_bitrate=231&pp=&hot_cdn=57345&deploy_env=prod&vd=bc&src=puv3&order=1",
-    "expires": 1796836155,
+    "url": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/438406/live_4pokqr_Su5zyFI_d2z48_2500.m3u8?expires=1796837342&len=0&oi=346242260&pt=web&qn=250&trid=1000232b4e5fbd212b411a854bc3446b1981&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=b5d943954cebcac01aeb6498a9d31b9d&site=4497d7916462c021698706d9a0be81ea&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&p2p_type=-1&hot_cdn=57345&codec=0&hdr_type=0&deploy_env=prod&origin_bitrate=231&score=36&sk=38fa21bccc2be71bfc0c4d3115f3c713&sl=1&cid=1929639184&pp=&info_source=cache&source=puv3_onetier&media_type=0&suffix=2500&vd=bc&src=puv3&order=1",
+    "flvUrl": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/438406/live_4pokqr_Su5zyFI_d2z48_2500.flv?expires=1796837342&len=0&oi=346242260&pt=web&qn=250&trid=1000232b4e5fbd212b411a854bc3446b1981&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=b5d943954cebcac01aeb6498a9d31b9d&site=4497d7916462c021698706d9a0be81ea&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&p2p_type=-1&hot_cdn=57345&codec=0&hdr_type=0&deploy_env=prod&origin_bitrate=231&score=36&sk=38fa21bccc2be71bfc0c4d3115f3c713&sl=1&cid=1929639184&pp=&info_source=cache&source=puv3_onetier&media_type=0&suffix=2500&vd=bc&src=puv3&order=1",
+    "expires": 1796837342,
     "qn": 250,
     "qnName": "超清",
     "type": "hls"
@@ -61,7 +61,7 @@
    "title": "WS现在不可能很虚弱",
    "live": false,
    "online": 0,
-   "attention": 105358,
+   "attention": 105357,
    "uname": "",
    "area": "英雄联盟",
    "cover": "",
