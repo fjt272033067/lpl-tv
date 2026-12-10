@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T09:55:44.022Z",
+ "updatedAt": "2026-12-10T10:15:28.900Z",
  "currentMatch": "",
  "rooms": [
   {
@@ -7,15 +7,15 @@
    "uid": 50329118,
    "title": "【预告】14号16点WEG vs OIG",
    "live": true,
-   "online": 61737,
-   "attention": 18128687,
+   "online": 56776,
+   "attention": 18128658,
    "uname": "",
    "area": "游戏赛事",
    "cover": "data/cover/7734200.jpg",
    "stream": {
-    "url": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/719882/live_7734200_bs_1348183_1500.m3u8?expires=1796900140&len=0&oi=336553757&pt=web&qn=150&trid=10004dfa47a06af7fdaa34fddd0d4a6b1a77&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=882c2091e7028467a701425dfeeacf87&site=2c1884d5da14ffdc00ddf181b60cd592&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&hot_cdn=852364&cid=7734200&codec=0&media_type=0&score=100&deploy_env=prod&suffix=1500&sk=e1f4ebebe465a2c143c02b0228f25a8b&sl=10&p2p_type=-1&pp=&info_source=hot_cache&origin_bitrate=804&hdr_type=0&source=puv3_onetier&vd=bc&src=puv3&order=1",
-    "flvUrl": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/719882/live_7734200_bs_1348183_1500.flv?expires=1796900140&len=0&oi=336553757&pt=web&qn=150&trid=10004dfa47a06af7fdaa34fddd0d4a6b1a77&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=882c2091e7028467a701425dfeeacf87&site=2c1884d5da14ffdc00ddf181b60cd592&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&hot_cdn=852364&cid=7734200&codec=0&media_type=0&score=100&deploy_env=prod&suffix=1500&sk=e1f4ebebe465a2c143c02b0228f25a8b&sl=10&p2p_type=-1&pp=&info_source=hot_cache&origin_bitrate=804&hdr_type=0&source=puv3_onetier&vd=bc&src=puv3&order=1",
-    "expires": 1796900140,
+    "url": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/360295/live_7734200_bs_1348183_1500.m3u8?expires=1796901326&len=0&oi=2897788661&pt=web&qn=150&trid=100047bbd0fc140a9fd61652e806386b1a7b&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=279789174428857583a5ba67586c01e9&site=627e5805a52638ef86be1e6ae0c7d9ea&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&hdr_type=0&codec=0&media_type=0&deploy_env=prod&sk=e1f4ebebe465a2c143c02b0228f25a8b&suffix=1500&info_source=hot_cache&origin_bitrate=711&hot_cdn=852364&cid=7734200&score=100&source=puv3_onetier&sl=10&pp=&p2p_type=-1&vd=bc&src=puv3&order=1",
+    "flvUrl": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/360295/live_7734200_bs_1348183_1500.flv?expires=1796901326&len=0&oi=2897788661&pt=web&qn=150&trid=100047bbd0fc140a9fd61652e806386b1a7b&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=279789174428857583a5ba67586c01e9&site=627e5805a52638ef86be1e6ae0c7d9ea&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&hdr_type=0&codec=0&media_type=0&deploy_env=prod&sk=e1f4ebebe465a2c143c02b0228f25a8b&suffix=1500&info_source=hot_cache&origin_bitrate=711&hot_cdn=852364&cid=7734200&score=100&source=puv3_onetier&sl=10&pp=&p2p_type=-1&vd=bc&src=puv3&order=1",
+    "expires": 1796901326,
     "qn": 150,
     "qnName": "高清",
     "type": "hls"
@@ -27,15 +27,15 @@
    "uid": 1472898403,
    "title": "WGP影之诗全球总决赛",
    "live": true,
-   "online": 10570,
+   "online": 10149,
    "attention": 67066,
    "uname": "",
    "area": "影之诗",
    "cover": "",
    "stream": {
-    "url": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/620301/live_ocxboj_SmjHe7R_bonzh_2500.m3u8?expires=1796900143&len=0&oi=336553757&pt=web&qn=250&trid=100004763aeb93f53e6e48e3964a446b1a77&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=ba85530b60fb966be7c0e4614c17b31a&site=36e6a98dad2ea1f93358b48b54422b61&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&suffix=2500&pp=rtmp&deploy_env=prod&codec=0&p2p_type=-1&media_type=0&score=1&sk=af46489a08eeb973a20027288a45a909&sl=2&hdr_type=0&info_source=cache&hot_cdn=57353&origin_bitrate=1731&source=puv3_onetier&cid=24394856&vd=bc&src=puv3&order=1",
-    "flvUrl": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/620301/live_ocxboj_SmjHe7R_bonzh_2500.flv?expires=1796900143&len=0&oi=336553757&pt=web&qn=250&trid=100004763aeb93f53e6e48e3964a446b1a77&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=ba85530b60fb966be7c0e4614c17b31a&site=36e6a98dad2ea1f93358b48b54422b61&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&suffix=2500&pp=rtmp&deploy_env=prod&codec=0&p2p_type=-1&media_type=0&score=1&sk=af46489a08eeb973a20027288a45a909&sl=2&hdr_type=0&info_source=cache&hot_cdn=57353&origin_bitrate=1731&source=puv3_onetier&cid=24394856&vd=bc&src=puv3&order=1",
-    "expires": 1796900143,
+    "url": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/644468/live_ocxboj_SmjHe7R_bonzh_2500.m3u8?expires=1796901328&len=0&oi=2897788661&pt=web&qn=250&trid=100032d2cbc77722b9a227fe6e9c586b1a7b&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=90e259c9afb29c3a9d1654dbefc4e7b6&site=eff6eadad4715d11cbc7ca3a8617a332&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&cid=24394856&info_source=cache&sk=af46489a08eeb973a20027288a45a909&source=puv3_onetier&codec=0&score=1&deploy_env=prod&origin_bitrate=1703&media_type=0&p2p_type=-1&pp=rtmp&sl=2&suffix=2500&hdr_type=0&hot_cdn=57353&vd=bc&src=puv3&order=1",
+    "flvUrl": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/644468/live_ocxboj_SmjHe7R_bonzh_2500.flv?expires=1796901328&len=0&oi=2897788661&pt=web&qn=250&trid=100032d2cbc77722b9a227fe6e9c586b1a7b&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=90e259c9afb29c3a9d1654dbefc4e7b6&site=eff6eadad4715d11cbc7ca3a8617a332&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&cid=24394856&info_source=cache&sk=af46489a08eeb973a20027288a45a909&source=puv3_onetier&codec=0&score=1&deploy_env=prod&origin_bitrate=1703&media_type=0&p2p_type=-1&pp=rtmp&sl=2&suffix=2500&hdr_type=0&hot_cdn=57353&vd=bc&src=puv3&order=1",
+    "expires": 1796901328,
     "qn": 250,
     "qnName": "超清",
     "type": "hls"
@@ -48,7 +48,7 @@
    "title": "2026英雄联盟全球总决赛二路直播间",
    "live": false,
    "online": 0,
-   "attention": 4293022,
+   "attention": 4293021,
    "uname": "",
    "area": "游戏赛事",
    "cover": "data/cover/8016907.jpg",
