@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T23:19:36.281Z",
+ "updatedAt": "2026-12-11T23:39:25.122Z",
  "currentMatch": "",
  "rooms": [
   {
@@ -7,15 +7,15 @@
    "uid": 50329118,
    "title": "【预告】14号16点WEG vs OIG",
    "live": true,
-   "online": 33533,
-   "attention": 18125515,
+   "online": 33416,
+   "attention": 18125508,
    "uname": "",
    "area": "游戏赛事",
    "cover": "data/cover/7734200.jpg",
    "stream": {
-    "url": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/422509/live_7734200_bs_1348183_1500.m3u8?expires=1797034774&len=0&oi=2227447205&pt=web&qn=150&trid=10000f0180a9668b967445ac3935da6b1c85&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=049450fcbc744052d742b3fd3c2b0350&site=4e9cfc637d3355c69e885101e2520788&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&source=puv3_onetier&suffix=1500&hot_cdn=852364&p2p_type=-1&cid=7734200&origin_bitrate=769&score=100&sk=e1f4ebebe465a2c143c02b0228f25a8b&hdr_type=0&codec=0&info_source=hot_cache&pp=&deploy_env=prod&sl=10&media_type=0&vd=bc&src=puv3&order=1",
-    "flvUrl": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/422509/live_7734200_bs_1348183_1500.flv?expires=1797034774&len=0&oi=2227447205&pt=web&qn=150&trid=10000f0180a9668b967445ac3935da6b1c85&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=049450fcbc744052d742b3fd3c2b0350&site=4e9cfc637d3355c69e885101e2520788&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&source=puv3_onetier&suffix=1500&hot_cdn=852364&p2p_type=-1&cid=7734200&origin_bitrate=769&score=100&sk=e1f4ebebe465a2c143c02b0228f25a8b&hdr_type=0&codec=0&info_source=hot_cache&pp=&deploy_env=prod&sl=10&media_type=0&vd=bc&src=puv3&order=1",
-    "expires": 1797034774,
+    "url": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/746573/live_7734200_bs_1348183_1500.m3u8?expires=1797035963&len=0&oi=53124517&pt=web&qn=150&trid=10002c49eb1402fed6be1a00c42f616b1c89&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=dc778df2209f69a3aa782bfa79fa1bb3&site=968aea7ebc6e0ffa5172777f382bad1d&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&source=puv3_onetier&origin_bitrate=349&media_type=0&score=100&codec=0&sk=e1f4ebebe465a2c143c02b0228f25a8b&suffix=1500&info_source=hot_cache&deploy_env=prod&cid=7734200&sl=10&pp=&hot_cdn=852364&hdr_type=0&p2p_type=-1&vd=bc&src=puv3&order=1",
+    "flvUrl": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/746573/live_7734200_bs_1348183_1500.flv?expires=1797035963&len=0&oi=53124517&pt=web&qn=150&trid=10002c49eb1402fed6be1a00c42f616b1c89&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=dc778df2209f69a3aa782bfa79fa1bb3&site=968aea7ebc6e0ffa5172777f382bad1d&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&source=puv3_onetier&origin_bitrate=349&media_type=0&score=100&codec=0&sk=e1f4ebebe465a2c143c02b0228f25a8b&suffix=1500&info_source=hot_cache&deploy_env=prod&cid=7734200&sl=10&pp=&hot_cdn=852364&hdr_type=0&p2p_type=-1&vd=bc&src=puv3&order=1",
+    "expires": 1797035963,
     "qn": 150,
     "qnName": "高清",
     "type": "hls"
