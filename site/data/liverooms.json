@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T16:43:13.111Z",
+ "updatedAt": "2026-12-11T17:03:11.442Z",
  "currentMatch": "",
  "rooms": [
   {
@@ -7,15 +7,15 @@
    "uid": 50329118,
    "title": "【预告】14号16点WEG vs OIG",
    "live": true,
-   "online": 40835,
-   "attention": 18125816,
+   "online": 39425,
+   "attention": 18125777,
    "uname": "",
    "area": "游戏赛事",
    "cover": "data/cover/7734200.jpg",
    "stream": {
-    "url": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/482384/live_7734200_bs_1348183_1500.m3u8?expires=1797010991&len=0&oi=2227453625&pt=web&qn=150&trid=10001e496cec2c14ef4e2754877ebc6b1c28&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=eb89b93796bd8c665db9a868410b7e39&site=db04946455122a82cd67a41f3ae63dba&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&origin_bitrate=747&hot_cdn=852364&score=100&suffix=1500&sk=e1f4ebebe465a2c143c02b0228f25a8b&source=puv3_onetier&codec=0&p2p_type=-1&info_source=hot_cache&deploy_env=prod&hdr_type=0&pp=&media_type=0&cid=7734200&sl=10&vd=bc&src=puv3&order=1",
-    "flvUrl": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/482384/live_7734200_bs_1348183_1500.flv?expires=1797010991&len=0&oi=2227453625&pt=web&qn=150&trid=10001e496cec2c14ef4e2754877ebc6b1c28&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=eb89b93796bd8c665db9a868410b7e39&site=db04946455122a82cd67a41f3ae63dba&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&origin_bitrate=747&hot_cdn=852364&score=100&suffix=1500&sk=e1f4ebebe465a2c143c02b0228f25a8b&source=puv3_onetier&codec=0&p2p_type=-1&info_source=hot_cache&deploy_env=prod&hdr_type=0&pp=&media_type=0&cid=7734200&sl=10&vd=bc&src=puv3&order=1",
-    "expires": 1797010991,
+    "url": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/232794/live_7734200_bs_1348183_1500.m3u8?expires=1797012189&len=0&oi=347028537&pt=web&qn=150&trid=10000a635f0c359c6bfd2dbca5c8246b1c2c&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=6441de8601a150564363c7349a33ab95&site=73cd36ac0878e870ad96e9b92ab02c60&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&score=100&pp=&origin_bitrate=442&suffix=1500&p2p_type=-1&source=puv3_onetier&sl=10&deploy_env=prod&hdr_type=0&hot_cdn=852364&sk=e1f4ebebe465a2c143c02b0228f25a8b&cid=7734200&codec=0&info_source=hot_cache&media_type=0&vd=bc&src=puv3&order=1",
+    "flvUrl": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/232794/live_7734200_bs_1348183_1500.flv?expires=1797012189&len=0&oi=347028537&pt=web&qn=150&trid=10000a635f0c359c6bfd2dbca5c8246b1c2c&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=6441de8601a150564363c7349a33ab95&site=73cd36ac0878e870ad96e9b92ab02c60&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&score=100&pp=&origin_bitrate=442&suffix=1500&p2p_type=-1&source=puv3_onetier&sl=10&deploy_env=prod&hdr_type=0&hot_cdn=852364&sk=e1f4ebebe465a2c143c02b0228f25a8b&cid=7734200&codec=0&info_source=hot_cache&media_type=0&vd=bc&src=puv3&order=1",
+    "expires": 1797012189,
     "qn": 150,
     "qnName": "高清",
     "type": "hls"
@@ -41,7 +41,7 @@
    "title": "WS现在很虚弱",
    "live": false,
    "online": 0,
-   "attention": 105323,
+   "attention": 105322,
    "uname": "",
    "area": "英雄联盟",
    "cover": "",
