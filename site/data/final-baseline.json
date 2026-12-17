@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-16T16:22:10.985Z",
+ "updatedAt": "2026-12-17T15:01:53.466Z",
  "source": {
   "schedule": "site/data/schedule.json",
-  "scheduleUpdatedAt": "2026-12-16T16:21:46.687Z",
+  "scheduleUpdatedAt": "2026-12-17T15:01:33.108Z",
   "danmakuFiles": 202
  },
  "match": {
@@ -13,20 +13,20 @@
   "mode": "BO5",
   "date": "2026-12-19 16:00:00",
   "place": "默认",
-  "teamA": "小组第一",
-  "teamB": "M12胜者",
+  "teamA": "GBS",
+  "teamB": "PIG",
   "score": "0:0"
  },
  "teams": {
-  "小组第一": {
+  "GBS": {
    "series": {
-    "w": 0,
+    "w": 4,
     "l": 0,
-    "played": 0
+    "played": 4
    },
    "games": {
-    "w": 0,
-    "l": 0
+    "w": 8,
+    "l": 2
    },
    "bo5": {
     "w": 0,
@@ -38,42 +38,64 @@
     "series": [],
     "sweepRate": 0
    },
-   "restDays": null,
-   "lastMatch": null
+   "restDays": 10,
+   "lastMatch": {
+    "date": "2026-12-09 19:00:00",
+    "opponent": "PIG"
+   }
   },
-  "M12胜者": {
+  "PIG": {
    "series": {
-    "w": 0,
-    "l": 0,
-    "played": 0
+    "w": 3,
+    "l": 2,
+    "played": 5
    },
    "games": {
-    "w": 0,
-    "l": 0
+    "w": 9,
+    "l": 7
    },
    "bo5": {
-    "w": 0,
+    "w": 1,
     "l": 0,
-    "played": 0,
-    "gamesW": 0,
-    "gamesL": 0,
+    "played": 1,
+    "gamesW": 3,
+    "gamesL": 2,
     "sweeps": 0,
-    "series": [],
+    "series": [
+     {
+      "date": "2026-12-15 16:00:00",
+      "phase": "半决赛",
+      "opponent": "WEG",
+      "score": "3:2",
+      "mode": "BO5",
+      "won": true
+     }
+    ],
     "sweepRate": 0
    },
-   "restDays": null,
-   "lastMatch": null
+   "restDays": 4,
+   "lastMatch": {
+    "date": "2026-12-15 16:00:00",
+    "opponent": "WEG"
+   }
   }
  },
  "h2h": {
-  "played": 1,
+  "played": 2,
   "matches": [
+   {
+    "date": "2026-12-09 19:00:00",
+    "event": "2026解说主持杯",
+    "score": "1:2",
+    "a": "PIG",
+    "b": "GBS"
+   },
    {
     "date": "2026-12-19 16:00:00",
     "event": "2026解说主持杯",
     "score": "0:0",
-    "a": "小组第一",
-    "b": "M12胜者"
+    "a": "GBS",
+    "b": "PIG"
    }
   ]
  },
@@ -81,29 +103,29 @@
   "method": "Bradley-Terry 对位单小局胜率 + 负二项 BO5 结算",
   "inputs": {
    "a": {
-    "team": "小组第一",
+    "team": "GBS",
     "bo5GamesWon": 0,
     "bo5GamesLost": 0,
     "smoothed": 0.5
    },
    "b": {
-    "team": "M12胜者",
-    "bo5GamesWon": 0,
-    "bo5GamesLost": 0,
-    "smoothed": 0.5
+    "team": "PIG",
+    "bo5GamesWon": 3,
+    "bo5GamesLost": 2,
+    "smoothed": 0.5714285714285714
    }
   },
-  "perGameWinProb": 0.5,
-  "prior": 0.5,
+  "perGameWinProb": 0.4666666666666667,
+  "prior": 0.437684938271605,
   "derivation": [
-   "小组第一 本届 BO5 小局 0胜0负 → 平滑 (0+1)/(0+2) = 0.5000",
-   "M12胜者 本届 BO5 小局 0胜0负 → 平滑 (0+1)/(0+2) = 0.5000",
-   "对位单小局胜率 p = 0.5000 / (0.5000 + 0.5000) = 0.5000",
-   "赛前先验（0:0）= p³(1 + 3q + 6q²) = 50.00%"
+   "GBS 本届 BO5 小局 0胜0负 → 平滑 (0+1)/(0+2) = 0.5000",
+   "PIG 本届 BO5 小局 3胜2负 → 平滑 (3+1)/(5+2) = 0.5714",
+   "对位单小局胜率 p = 0.5000 / (0.5000 + 0.5714) = 0.4667",
+   "赛前先验（0:0）= p³(1 + 3q + 6q²) = 43.77%"
   ]
  },
  "danmaku": {
-  "sampleCount": 9885,
+  "sampleCount": 9918,
   "hotDict": [
    "GEN",
    "BLG",
@@ -236,15 +258,15 @@
    },
    {
     "word": "IG",
-    "count": 362
+    "count": 401
    },
    {
     "word": "强",
-    "count": 263
+    "count": 262
    },
    {
     "word": "AL",
-    "count": 227
+    "count": 229
    },
    {
     "word": "上单",
@@ -268,7 +290,7 @@
    },
    {
     "word": "下路",
-    "count": 141
+    "count": 143
    },
    {
     "word": "Chovy",
@@ -283,12 +305,12 @@
     "count": 133
    },
    {
-    "word": "帅",
-    "count": 122
+    "word": "冠军",
+    "count": 123
    },
    {
-    "word": "冠军",
-    "count": 121
+    "word": "帅",
+    "count": 122
    },
    {
     "word": "稳",
@@ -296,7 +318,7 @@
    },
    {
     "word": "菜",
-    "count": 106
+    "count": 105
    },
    {
     "word": "G2",
@@ -304,16 +326,16 @@
    },
    {
     "word": "T1",
-    "count": 92
+    "count": 93
    },
    {
-    "word": "状态",
-    "count": 81
+    "word": "BP",
+    "count": 84
    }
   ],
   "sentiment": {
-   "positive": 1835,
-   "negative": 618,
+   "positive": 1840,
+   "negative": 619,
    "index": 74.8,
    "method": "词典法（正/负情绪词命中次数占比），仅供趋势参考"
   },
@@ -402,7 +424,7 @@
   "milestoneTags": [
    {
     "tag": "冠军",
-    "count": 108
+    "count": 110
    },
    {
     "tag": "先锋",
