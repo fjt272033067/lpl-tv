@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-19T09:01:34.152Z",
+ "updatedAt": "2026-12-19T09:59:31.930Z",
  "source": {
   "schedule": "site/data/schedule.json",
-  "scheduleUpdatedAt": "2026-12-19T09:01:10.971Z",
+  "scheduleUpdatedAt": "2026-12-19T09:59:09.479Z",
   "danmakuFiles": 202
  },
  "match": {
@@ -15,7 +15,7 @@
   "place": "默认",
   "teamA": "GBS",
   "teamB": "PIG",
-  "score": "1:0"
+  "score": "2:0"
  },
  "teams": {
   "GBS": {
@@ -93,7 +93,7 @@
    {
     "date": "2026-12-19 16:00:00",
     "event": "2026解说主持杯",
-    "score": "1:0",
+    "score": "2:0",
     "a": "GBS",
     "b": "PIG"
    }
