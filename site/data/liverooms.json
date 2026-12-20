@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:13:02.011Z",
+ "updatedAt": "2026-12-20T05:32:34.302Z",
  "currentMatch": "",
  "rooms": [
   {
@@ -7,15 +7,15 @@
    "uid": 50329118,
    "title": "恭喜GBS获得解说主持杯冠军",
    "live": true,
-   "online": 50260,
-   "attention": 18108460,
+   "online": 44104,
+   "attention": 18108433,
    "uname": "",
    "area": "游戏赛事",
    "cover": "data/cover/7734200.jpg",
    "stream": {
-    "url": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/112980/live_50329118_9516950_1500.m3u8?expires=1797747180&len=0&oi=1251956597&pt=web&qn=150&trid=10007f5c0d56fe207eac324034d3aa6b2763&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=66d0dddd7b6233e18cf40574b6e1da97&site=97dfe66deb039f0f9270db1c7e097d68&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&cid=7734200&info_source=hot_cache&sl=10&sk=bb76d57d3d41df8544cbd17ff795d427&hdr_type=0&origin_bitrate=822&score=100&codec=0&source=puv3_onetier&deploy_env=prod&pp=&media_type=0&p2p_type=-1&suffix=1500&hot_cdn=852364&vd=bc&src=puv3&order=1",
-    "flvUrl": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/112980/live_50329118_9516950_1500.flv?expires=1797747180&len=0&oi=1251956597&pt=web&qn=150&trid=10007f5c0d56fe207eac324034d3aa6b2763&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=66d0dddd7b6233e18cf40574b6e1da97&site=97dfe66deb039f0f9270db1c7e097d68&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&cid=7734200&info_source=hot_cache&sl=10&sk=bb76d57d3d41df8544cbd17ff795d427&hdr_type=0&origin_bitrate=822&score=100&codec=0&source=puv3_onetier&deploy_env=prod&pp=&media_type=0&p2p_type=-1&suffix=1500&hot_cdn=852364&vd=bc&src=puv3&order=1",
-    "expires": 1797747180,
+    "url": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/616160/live_50329118_9516950_1500.m3u8?expires=1797748352&len=0&oi=859395880&pt=web&qn=150&trid=10006a3c5269da9785b446dec075046b2768&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=4c635e796734a481beed09a23af848ba&site=8cc36664e13cca11381f4a4592eb91bd&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&source=puv3_onetier&p2p_type=-1&sk=bb76d57d3d41df8544cbd17ff795d427&hdr_type=0&origin_bitrate=1246&media_type=0&suffix=1500&deploy_env=prod&cid=7734200&info_source=hot_cache&pp=&score=100&codec=0&sl=10&hot_cdn=852364&vd=bc&src=puv3&order=1",
+    "flvUrl": "https://d1--ov-gotcha05.bilivideo.com/live-bvc/616160/live_50329118_9516950_1500.flv?expires=1797748352&len=0&oi=859395880&pt=web&qn=150&trid=10006a3c5269da9785b446dec075046b2768&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha05&sign=4c635e796734a481beed09a23af848ba&site=8cc36664e13cca11381f4a4592eb91bd&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&source=puv3_onetier&p2p_type=-1&sk=bb76d57d3d41df8544cbd17ff795d427&hdr_type=0&origin_bitrate=1246&media_type=0&suffix=1500&deploy_env=prod&cid=7734200&info_source=hot_cache&pp=&score=100&codec=0&sl=10&hot_cdn=852364&vd=bc&src=puv3&order=1",
+    "expires": 1797748352,
     "qn": 150,
     "qnName": "高清",
     "type": "hls"
