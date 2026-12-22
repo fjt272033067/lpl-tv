@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T14:25:40.668Z",
+ "updatedAt": "2026-12-22T14:45:12.847Z",
  "currentMatch": "",
  "rooms": [
   {
@@ -7,15 +7,15 @@
    "uid": 30998644,
    "title": "纯LOL直播间",
    "live": true,
-   "online": 5778,
-   "attention": 105110,
+   "online": 5291,
+   "attention": 105109,
    "uname": "",
    "area": "英雄联盟",
    "cover": "",
    "stream": {
-    "url": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/227820/live_igepg_SHFE8Nw_3vmzq_2500.m3u8?expires=1797953140&len=0&oi=679273555&pt=web&qn=250&trid=10002d5ff5858e75d25d32692bbb8e6b2a88&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=80db8fc28cd51c5dd6d448edf9693c92&site=bc2d087e84dc1f4ef3129615a448366c&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&cid=613087&hot_cdn=57345&info_source=origin&sl=1&hdr_type=0&sk=f01297b89b1d0feb390ac5846f07fbfc&origin_bitrate=1809&codec=0&suffix=2500&p2p_type=-1&score=1&media_type=0&source=puv3_onetier&deploy_env=prod&pp=&vd=bc&src=puv3&order=1",
-    "flvUrl": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/227820/live_igepg_SHFE8Nw_3vmzq_2500.flv?expires=1797953140&len=0&oi=679273555&pt=web&qn=250&trid=10002d5ff5858e75d25d32692bbb8e6b2a88&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=80db8fc28cd51c5dd6d448edf9693c92&site=bc2d087e84dc1f4ef3129615a448366c&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&cid=613087&hot_cdn=57345&info_source=origin&sl=1&hdr_type=0&sk=f01297b89b1d0feb390ac5846f07fbfc&origin_bitrate=1809&codec=0&suffix=2500&p2p_type=-1&score=1&media_type=0&source=puv3_onetier&deploy_env=prod&pp=&vd=bc&src=puv3&order=1",
-    "expires": 1797953140,
+    "url": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/297442/live_igepg_SHFE8Nw_3vmzq_2500.m3u8?expires=1797954312&len=0&oi=350043479&pt=web&qn=250&trid=10005f9ea5516c39352959eeef01246b2a8c&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=61e70b5521f7cfb3527a4cc3484371d4&site=66bca129936a1849fbb81418ee3da360&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&hot_cdn=57345&pp=&info_source=origin&codec=0&score=1&deploy_env=prod&cid=613087&sl=1&origin_bitrate=791&source=puv3_onetier&media_type=0&hdr_type=0&suffix=2500&sk=f01297b89b1d0feb390ac5846f07fbfc&p2p_type=-1&vd=bc&src=puv3&order=1",
+    "flvUrl": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/297442/live_igepg_SHFE8Nw_3vmzq_2500.flv?expires=1797954312&len=0&oi=350043479&pt=web&qn=250&trid=10005f9ea5516c39352959eeef01246b2a8c&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=61e70b5521f7cfb3527a4cc3484371d4&site=66bca129936a1849fbb81418ee3da360&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&hot_cdn=57345&pp=&info_source=origin&codec=0&score=1&deploy_env=prod&cid=613087&sl=1&origin_bitrate=791&source=puv3_onetier&media_type=0&hdr_type=0&suffix=2500&sk=f01297b89b1d0feb390ac5846f07fbfc&p2p_type=-1&vd=bc&src=puv3&order=1",
+    "expires": 1797954312,
     "qn": 250,
     "qnName": "超清",
     "type": "hls"
@@ -28,7 +28,7 @@
    "title": "恭喜GBS获得解说主持杯冠军",
    "live": false,
    "online": 0,
-   "attention": 18104439,
+   "attention": 18104410,
    "uname": "",
    "area": "游戏赛事",
    "cover": "data/cover/7734200.jpg",
@@ -41,7 +41,7 @@
    "title": "2026英雄联盟全球总决赛二路直播间",
    "live": false,
    "online": 0,
-   "attention": 4291047,
+   "attention": 4291045,
    "uname": "",
    "area": "游戏赛事",
    "cover": "data/cover/8016907.jpg",
