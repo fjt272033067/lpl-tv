@@ -1,34 +1,14 @@
 {
- "updatedAt": "2026-12-23T15:55:30.225Z",
+ "updatedAt": "2026-12-23T16:33:43.760Z",
  "currentMatch": "",
  "rooms": [
-  {
-   "roomid": 613087,
-   "uid": 30998644,
-   "title": "纯LOL直播间",
-   "live": true,
-   "online": 4508,
-   "attention": 105055,
-   "uname": "",
-   "area": "英雄联盟",
-   "cover": "",
-   "stream": {
-    "url": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/214690/live_igepg_SP4pyT9_3vmzq_2500.m3u8?expires=1798044929&len=0&oi=346640112&pt=web&qn=250&trid=10000fb2328f6b80b84f65eeffc0e96b2bee&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=fbe5d7d0fccfe2d29972ce4dc8e92e05&site=374db9c8df5d6ce0a1d47834f6a92b6a&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&pp=&cid=613087&sl=1&p2p_type=-1&suffix=2500&deploy_env=prod&hdr_type=0&codec=0&media_type=0&sk=ff504a7598ad34691e5288b7a3a16c99&origin_bitrate=2052&score=1&info_source=origin&hot_cdn=57345&source=puv3_onetier&vd=bc&src=puv3&order=1",
-    "flvUrl": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/214690/live_igepg_SP4pyT9_3vmzq_2500.flv?expires=1798044929&len=0&oi=346640112&pt=web&qn=250&trid=10000fb2328f6b80b84f65eeffc0e96b2bee&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=fbe5d7d0fccfe2d29972ce4dc8e92e05&site=374db9c8df5d6ce0a1d47834f6a92b6a&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&pp=&cid=613087&sl=1&p2p_type=-1&suffix=2500&deploy_env=prod&hdr_type=0&codec=0&media_type=0&sk=ff504a7598ad34691e5288b7a3a16c99&origin_bitrate=2052&score=1&info_source=origin&hot_cdn=57345&source=puv3_onetier&vd=bc&src=puv3&order=1",
-    "expires": 1798044929,
-    "qn": 250,
-    "qnName": "超清",
-    "type": "hls"
-   },
-   "biliUrl": "https://live.bilibili.com/613087"
-  },
   {
    "roomid": 7734200,
    "uid": 50329118,
    "title": "恭喜GBS获得解说主持杯冠军",
    "live": false,
    "online": 0,
-   "attention": 18102860,
+   "attention": 18102807,
    "uname": "",
    "area": "游戏赛事",
    "cover": "data/cover/7734200.jpg",
@@ -41,12 +21,25 @@
    "title": "2026英雄联盟全球总决赛二路直播间",
    "live": false,
    "online": 0,
-   "attention": 4290849,
+   "attention": 4290841,
    "uname": "",
    "area": "游戏赛事",
    "cover": "data/cover/8016907.jpg",
    "stream": null,
    "biliUrl": "https://live.bilibili.com/8016907"
+  },
+  {
+   "roomid": 613087,
+   "uid": 30998644,
+   "title": "纯LOL直播间",
+   "live": false,
+   "online": 0,
+   "attention": 105052,
+   "uname": "",
+   "area": "英雄联盟",
+   "cover": "",
+   "stream": null,
+   "biliUrl": "https://live.bilibili.com/613087"
   }
  ],
  "externalRooms": [
