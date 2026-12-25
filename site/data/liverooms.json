@@ -1,34 +1,14 @@
 {
- "updatedAt": "2026-12-25T06:21:05.532Z",
+ "updatedAt": "2026-12-25T06:40:27.554Z",
  "currentMatch": "",
  "rooms": [
-  {
-   "roomid": 11895576,
-   "uid": 343788186,
-   "title": "s17全球总决赛",
-   "live": true,
-   "online": 9,
-   "attention": 67,
-   "uname": "",
-   "area": "英雄联盟",
-   "cover": "",
-   "stream": {
-    "url": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/524807/live_5ooknu_ScvYG1Z_2mszp.m3u8?expires=1798183264&len=0&oi=2899336883&pt=web&qn=10000&trid=100027f84a01013e221e2ec2638b2a6b2e0b&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=cce49f40385317e26c2d021c658cdac9&site=ec7506a80f60143c18e9b4664921209c&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&sk=e3c4c8d1bf0a54cb2493922f8dddcf26&hdr_type=0&media_type=0&p2p_type=-1&score=1&source=puv3_onetier&deploy_env=prod&sl=1&origin_bitrate=11897&hot_cdn=0&info_source=origin&suffix=origin&codec=0&pp=&cid=11895576&vd=bc&src=puv3&order=1",
-    "flvUrl": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/524807/live_5ooknu_ScvYG1Z_2mszp.flv?expires=1798183264&len=0&oi=2899336883&pt=web&qn=10000&trid=100027f84a01013e221e2ec2638b2a6b2e0b&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=cce49f40385317e26c2d021c658cdac9&site=ec7506a80f60143c18e9b4664921209c&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&sk=e3c4c8d1bf0a54cb2493922f8dddcf26&hdr_type=0&media_type=0&p2p_type=-1&score=1&source=puv3_onetier&deploy_env=prod&sl=1&origin_bitrate=11897&hot_cdn=0&info_source=origin&suffix=origin&codec=0&pp=&cid=11895576&vd=bc&src=puv3&order=1",
-    "expires": 1798183264,
-    "qn": 10000,
-    "qnName": "原画",
-    "type": "hls"
-   },
-   "biliUrl": "https://live.bilibili.com/11895576"
-  },
   {
    "roomid": 7734200,
    "uid": 50329118,
    "title": "恭喜GBS获得解说主持杯冠军",
    "live": false,
    "online": 0,
-   "attention": 18100962,
+   "attention": 18100940,
    "uname": "",
    "area": "游戏赛事",
    "cover": "data/cover/7734200.jpg",
@@ -41,7 +21,7 @@
    "title": "2026英雄联盟全球总决赛二路直播间",
    "live": false,
    "online": 0,
-   "attention": 4290581,
+   "attention": 4290580,
    "uname": "",
    "area": "游戏赛事",
    "cover": "data/cover/8016907.jpg",
