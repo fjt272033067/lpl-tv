@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T13:15:23.232Z",
+ "updatedAt": "2026-12-27T13:34:49.955Z",
  "currentMatch": "",
  "rooms": [
   {
@@ -7,15 +7,15 @@
    "uid": 37696942,
    "title": "【2026全球总决赛GEN vs BLG",
    "live": true,
-   "online": 19,
+   "online": 17,
    "attention": 304,
    "uname": "",
    "area": "主机游戏",
    "cover": "",
    "stream": {
-    "url": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/366177/live_mfz5a_SYKFfvf_5nizs.m3u8?expires=1798380922&len=0&oi=53124368&pt=web&qn=10000&trid=10005c1f74e9be3c1aea72f2eb019e6b310f&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=300feeffee2a6ad953d416163d3105a2&site=3ac965612a433626257866191bdc30c6&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&origin_bitrate=2810&info_source=origin&p2p_type=-1&sk=1db9a8af79b822eca5e63de3960c8f50&hot_cdn=0&codec=0&media_type=0&sl=1&hdr_type=0&pp=&deploy_env=prod&suffix=origin&score=1&cid=9700777&source=puv3_onetier&vd=bc&src=puv3&order=1",
-    "flvUrl": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/366177/live_mfz5a_SYKFfvf_5nizs.flv?expires=1798380922&len=0&oi=53124368&pt=web&qn=10000&trid=10005c1f74e9be3c1aea72f2eb019e6b310f&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=300feeffee2a6ad953d416163d3105a2&site=3ac965612a433626257866191bdc30c6&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&origin_bitrate=2810&info_source=origin&p2p_type=-1&sk=1db9a8af79b822eca5e63de3960c8f50&hot_cdn=0&codec=0&media_type=0&sl=1&hdr_type=0&pp=&deploy_env=prod&suffix=origin&score=1&cid=9700777&source=puv3_onetier&vd=bc&src=puv3&order=1",
-    "expires": 1798380922,
+    "url": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/687364/live_mfz5a_SYKFfvf_5nizs.m3u8?expires=1798382089&len=0&oi=887185684&pt=web&qn=10000&trid=10001f09b86935b0266568509d40fc6b3113&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=d738116ee0ba7d4a460eff9423791786&site=56635844d0b415ccff470ca58bc3dd9b&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&sk=1db9a8af79b822eca5e63de3960c8f50&score=1&info_source=origin&p2p_type=-1&hot_cdn=0&cid=9700777&media_type=0&hdr_type=0&sl=1&pp=&codec=0&suffix=origin&deploy_env=prod&source=puv3_onetier&origin_bitrate=2715&vd=bc&src=puv3&order=1",
+    "flvUrl": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/687364/live_mfz5a_SYKFfvf_5nizs.flv?expires=1798382089&len=0&oi=887185684&pt=web&qn=10000&trid=10001f09b86935b0266568509d40fc6b3113&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=d738116ee0ba7d4a460eff9423791786&site=56635844d0b415ccff470ca58bc3dd9b&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&sk=1db9a8af79b822eca5e63de3960c8f50&score=1&info_source=origin&p2p_type=-1&hot_cdn=0&cid=9700777&media_type=0&hdr_type=0&sl=1&pp=&codec=0&suffix=origin&deploy_env=prod&source=puv3_onetier&origin_bitrate=2715&vd=bc&src=puv3&order=1",
+    "expires": 1798382089,
     "qn": 10000,
     "qnName": "原画",
     "type": "hls"
@@ -28,7 +28,7 @@
    "title": "恭喜GBS获得解说主持杯冠军",
    "live": false,
    "online": 0,
-   "attention": 18098239,
+   "attention": 18098206,
    "uname": "",
    "area": "游戏赛事",
    "cover": "data/cover/7734200.jpg",
@@ -41,7 +41,7 @@
    "title": "2026英雄联盟全球总决赛二路直播间",
    "live": false,
    "online": 0,
-   "attention": 4290266,
+   "attention": 4290262,
    "uname": "",
    "area": "游戏赛事",
    "cover": "data/cover/8016907.jpg",
@@ -54,7 +54,7 @@
    "title": "看黄神王",
    "live": false,
    "online": 0,
-   "attention": 104991,
+   "attention": 104992,
    "uname": "",
    "area": "英雄联盟",
    "cover": "",
