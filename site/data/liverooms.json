@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T17:36:36.773Z",
+ "updatedAt": "2026-12-30T17:56:05.102Z",
  "currentMatch": "",
  "rooms": [
   {
@@ -7,15 +7,15 @@
    "uid": 30998644,
    "title": "看马桶VS花盆",
    "live": true,
-   "online": 5005,
+   "online": 4511,
    "attention": 104927,
    "uname": "",
    "area": "英雄联盟",
    "cover": "",
    "stream": {
-    "url": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/188781/live_igepg_SuIpSTO_3vmzq_2500.m3u8?expires=1798655796&len=0&oi=77227886&pt=web&qn=250&trid=100002349cdd3f3b195d740014d9036b3541&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=81f7e450089bee50e543d8ba61fcbcef&site=1b4e94931e7e7ab1fca6085d189f2722&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&sl=1&source=puv3_onetier&deploy_env=prod&hdr_type=0&score=1&p2p_type=-1&origin_bitrate=2100&sk=96d8a54538afc2c4fdc3ac38d6be87a3&pp=&info_source=origin&media_type=0&cid=613087&codec=0&hot_cdn=57345&suffix=2500&vd=bc&src=puv3&order=1",
-    "flvUrl": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/188781/live_igepg_SuIpSTO_3vmzq_2500.flv?expires=1798655796&len=0&oi=77227886&pt=web&qn=250&trid=100002349cdd3f3b195d740014d9036b3541&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=81f7e450089bee50e543d8ba61fcbcef&site=1b4e94931e7e7ab1fca6085d189f2722&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&sl=1&source=puv3_onetier&deploy_env=prod&hdr_type=0&score=1&p2p_type=-1&origin_bitrate=2100&sk=96d8a54538afc2c4fdc3ac38d6be87a3&pp=&info_source=origin&media_type=0&cid=613087&codec=0&hot_cdn=57345&suffix=2500&vd=bc&src=puv3&order=1",
-    "expires": 1798655796,
+    "url": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/908787/live_igepg_SuIpSTO_3vmzq_2500.m3u8?expires=1798656964&len=0&oi=819541342&pt=web&qn=250&trid=10005b06a705da8677e9467ac595e56b3545&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=2860fe342c6166ae432236257b362d56&site=54c556a587e02df25a1f17bffc01ecee&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&suffix=2500&origin_bitrate=1803&codec=0&hdr_type=0&pp=&cid=613087&score=1&media_type=0&sk=96d8a54538afc2c4fdc3ac38d6be87a3&info_source=cache&deploy_env=prod&source=puv3_onetier&p2p_type=-1&hot_cdn=57345&sl=1&vd=bc&src=puv3&order=1",
+    "flvUrl": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/908787/live_igepg_SuIpSTO_3vmzq_2500.flv?expires=1798656964&len=0&oi=819541342&pt=web&qn=250&trid=10005b06a705da8677e9467ac595e56b3545&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=2860fe342c6166ae432236257b362d56&site=54c556a587e02df25a1f17bffc01ecee&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&suffix=2500&origin_bitrate=1803&codec=0&hdr_type=0&pp=&cid=613087&score=1&media_type=0&sk=96d8a54538afc2c4fdc3ac38d6be87a3&info_source=cache&deploy_env=prod&source=puv3_onetier&p2p_type=-1&hot_cdn=57345&sl=1&vd=bc&src=puv3&order=1",
+    "expires": 1798656964,
     "qn": 250,
     "qnName": "超清",
     "type": "hls"
@@ -28,7 +28,7 @@
    "title": "恭喜GBS获得解说主持杯冠军",
    "live": false,
    "online": 0,
-   "attention": 18094408,
+   "attention": 18094389,
    "uname": "",
    "area": "游戏赛事",
    "cover": "data/cover/7734200.jpg",
