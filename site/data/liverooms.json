@@ -1,14 +1,34 @@
 {
- "updatedAt": "2026-12-31T09:42:15.950Z",
+ "updatedAt": "2026-12-31T14:53:01.847Z",
  "currentMatch": "",
  "rooms": [
+  {
+   "roomid": 613087,
+   "uid": 30998644,
+   "title": "正牌yume",
+   "live": true,
+   "online": 4308,
+   "attention": 104910,
+   "uname": "",
+   "area": "英雄联盟",
+   "cover": "",
+   "stream": {
+    "url": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/680043/live_igepg_SG7BKZK_3vmzq_2500.m3u8?expires=1798732381&len=0&oi=342697949&pt=web&qn=250&trid=1000682febf5d071259b17e919035a6b366c&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=f0bd8f19ba7ad18448f952bd121041ea&site=3ea8cbc6591724f786f9696f48fd8a39&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&source=puv3_onetier&p2p_type=-1&hdr_type=0&pp=&score=1&cid=613087&codec=0&info_source=cache&origin_bitrate=1390&sk=75df777ac79eca47ae50b393613d4470&deploy_env=prod&sl=1&hot_cdn=57345&suffix=2500&media_type=0&vd=bc&src=puv3&order=1",
+    "flvUrl": "https://d1--ov-gotcha07.bilivideo.com/live-bvc/680043/live_igepg_SG7BKZK_3vmzq_2500.flv?expires=1798732381&len=0&oi=342697949&pt=web&qn=250&trid=1000682febf5d071259b17e919035a6b366c&bmt=2&sigparams=cdn,expires,len,oi,pt,qn,trid,bmt&cdn=ov-gotcha07&sign=f0bd8f19ba7ad18448f952bd121041ea&site=3ea8cbc6591724f786f9696f48fd8a39&free_type=0&mid=0&sche=ban&trace=0&isp=other&rg=other&pv=other&source=puv3_onetier&p2p_type=-1&hdr_type=0&pp=&score=1&cid=613087&codec=0&info_source=cache&origin_bitrate=1390&sk=75df777ac79eca47ae50b393613d4470&deploy_env=prod&sl=1&hot_cdn=57345&suffix=2500&media_type=0&vd=bc&src=puv3&order=1",
+    "expires": 1798732381,
+    "qn": 250,
+    "qnName": "超清",
+    "type": "hls"
+   },
+   "biliUrl": "https://live.bilibili.com/613087"
+  },
   {
    "roomid": 7734200,
    "uid": 50329118,
    "title": "恭喜GBS获得解说主持杯冠军",
    "live": false,
    "online": 0,
-   "attention": 18093868,
+   "attention": 18093771,
    "uname": "",
    "area": "游戏赛事",
    "cover": "data/cover/7734200.jpg",
@@ -21,25 +41,12 @@
    "title": "2026英雄联盟全球总决赛二路直播间",
    "live": false,
    "online": 0,
-   "attention": 4289620,
+   "attention": 4289591,
    "uname": "",
    "area": "游戏赛事",
    "cover": "data/cover/8016907.jpg",
    "stream": null,
    "biliUrl": "https://live.bilibili.com/8016907"
-  },
-  {
-   "roomid": 613087,
-   "uid": 30998644,
-   "title": "看马桶VS花盆",
-   "live": false,
-   "online": 0,
-   "attention": 104923,
-   "uname": "",
-   "area": "英雄联盟",
-   "cover": "",
-   "stream": null,
-   "biliUrl": "https://live.bilibili.com/613087"
   }
  ],
  "externalRooms": [
